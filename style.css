@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fafafa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+
+#titulo-principal {
+    background-color: #444;
+    color: #fff;
+    font-weight: 700;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+}
+
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+
+
+main {
+    flex-grow: 1;
+    max-width: 900px;
+    margin: 30px auto;
+    width: 100%;
+}
+
+
+.secao {
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.secao:hover {
+    transform: translateY(-5px);
+}
+
+
+.subtitulo {
+    font-size: clamp(1.6rem, 2vw, 2rem);
+    color: #222;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+
+.descricao,
+.lançamento {
+    font-size: clamp(1rem, 1.2vw, 1.1rem);
+    color: #555;
+    margin-bottom: 18px;
+}
+
+
+.imagem {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-top: 15px;
+    transition: transform 0.3s ease;
+}
+
+.imagem:hover {
+    transform: scale(1.05);
+}
+
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    margin-top: auto;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.4);
+}
+
+
+@media (max-width: 600px) {
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 0 15px;
+        margin: 20px auto;
+    }
+
+    .secao {
+        padding: 20px 15px;
+        margin-bottom: 25px;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+    
+}
